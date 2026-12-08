@@ -12,10 +12,10 @@ cue vet -c -d '#ControlCatalog' github.com/gemaraproj/gemara@v1.6.0 <file>
 
 | ID | Severity | Finding | Already reported? |
 |---|---|---|---|
-| F1 | High | On a fresh checkout of `gemara` with the latest CUE (v0.18.0), `make tidycheck`, `make cuefmtcheck` and `make lintcue` all fail before I change anything. With CUE v0.15.1 all pass. CONTRIBUTING.md does not name a CUE version. | Yes: [gemara#666](https://github.com/gemaraproj/gemara/issues/666). The `tidycheck` part is not in that issue yet (see below). |
+| F1 | High | On a fresh checkout of `gemara` with the latest CUE (v0.18.0), `make tidycheck`, `make cuefmtcheck` and `make lintcue` all fail before I change anything. With CUE v0.15.1 all pass. CONTRIBUTING.md does not name a CUE version. | Yes: [gemara#666](https://github.com/gemaraproj/gemara/issues/666). I added the `tidycheck` result as a [comment](https://github.com/gemaraproj/gemara/issues/666#issuecomment-7500798371). |
 | F2 | Medium | Duplicate control id gives `conflicting values 1 and 0` with no line in my file | Yes: [gemara#678](https://github.com/gemaraproj/gemara/issues/678) |
-| F3 | Medium | A typo in `metadata.type` gives `N errors in empty disjunction` and lists a different artifact type first | No match found |
-| F4 | Medium (question) | `gemara-version: "9.9.9"` is accepted without error | No match found |
+| F3 | Medium | A typo in `metadata.type` gives `N errors in empty disjunction` and lists a different artifact type first | Filed: [gemara#685](https://github.com/gemaraproj/gemara/issues/685) |
+| F4 | Medium (question) | `gemara-version: "9.9.9"` is accepted without error | Filed as a question: [gemara#686](https://github.com/gemaraproj/gemara/issues/686) |
 | F5 | Low | With CUE v0.18.0, a misspelled field gives one extra error that points only into the schema | CUE behaviour; not a Gemara issue |
 | F6 | Low | `does not satisfy list.Contains("EXAMPLE.WEB.ACESS")` is hard to read at first | The tutorial explains it |
 | F7 | None | Tutorial steps 1 to 4 work exactly as written | |
