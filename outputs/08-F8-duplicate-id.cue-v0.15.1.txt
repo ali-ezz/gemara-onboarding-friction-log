@@ -1,0 +1,5 @@
+_uniqueControlIds."EXAMPLE.WEB.CTL01": conflicting values 1 and 0:
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:19:2
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:20:23
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:20:53
+exit code: 1

@@ -1,0 +1,8 @@
+}
+#Mapping: {
+    id:           string
+    source:       string
+    relationship: "implements" | "implemented-by" | "supports" | "supported-by" | "equivalent" | "subsumes" | "subsumed-by" | "no-match" | "relates-to"
+}
+#RelationshipType: "implements" | "implemented-by" | "supports" | "supported-by" | "equivalent" | "subsumes" | "subsumed-by" | "no-match" | "relates-to"
+#EntryType:        "Guideline" | "Statement" | "Control" | "AssessmentRequirement" | "Capability" | "Threat" | "Risk" | "Vector" | "Principle"

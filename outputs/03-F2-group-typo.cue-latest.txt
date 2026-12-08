@@ -1,0 +1,5 @@
+_groupValidation."0": invalid value ["EXAMPLE.WEB.ACCESS"] (does not satisfy list.Contains("EXAMPLE.WEB.ACESS")):
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:28:47
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:28:30
+    ./cases/03-F2-group-typo.yaml:27:12
+exit code: 1

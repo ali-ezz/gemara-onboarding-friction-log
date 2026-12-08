@@ -1,0 +1,8 @@
+evidence.cue
+guidancecatalog.cue
+mappingdocument.cue
+old-style alias syntax (=) is not allowed as of language version v0.18.0; use postfix syntax (~X or ~(K,V)):
+    metadata.cue:51:4
+old-style alias syntax (=) is not allowed as of language version v0.18.0; use postfix syntax (~X or ~(K,V)):
+    metadata.cue:54:4
+make: *** [cuefmtcheck] Error 1

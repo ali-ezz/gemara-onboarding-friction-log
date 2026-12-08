@@ -1,0 +1,3 @@
+  >  Linting CUE files (with module support) ...
+unknown flag: --verbose
+make: *** [lintcue] Error 1

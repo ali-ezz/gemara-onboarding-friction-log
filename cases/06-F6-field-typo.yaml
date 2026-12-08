@@ -1,0 +1,40 @@
+title: Example Web Service Controls
+metadata:
+  id: EXAMPLE.WEB
+  type: ControlCatalog
+  gemara-version: "1.6.0"
+  description: Two controls for a small web service, written for the Gemara tutorial.
+  version: 0.1.0
+  author:
+    id: your-github-handle
+    name: Your Name
+    type: Human
+  applicability-groups:
+    - id: production
+      title: Production
+      description: Live deployments that serve users.
+
+groups:
+  - id: EXAMPLE.WEB.ACCESS
+    title: Access control
+    description: Controls that decide who can reach the service and what they can do.
+
+controls:
+  - id: EXAMPLE.WEB.CTL01
+    title: Require multi-factor authentication for administrators
+    objective: |
+      Make a stolen password alone insufficient to take over an administrator account.
+    group: EXAMPLE.WEB.ACCESS
+    assessment-requirements:
+      - id: EXAMPLE.WEB.CTL01.AR01
+        txt: Every administrator account MUST require a second factor at sign-in.
+        applicability: ["production"]
+  - id: EXAMPLE.WEB.CTL02
+    title: Serve all traffic over TLS
+    objective: |
+      Keep credentials and session data from being read or changed in transit.
+    group: EXAMPLE.WEB.ACCESS
+    assessment-requirements:
+      - id: EXAMPLE.WEB.CTL02.AR01
+        text: The service MUST reject plain-HTTP requests or redirect them to HTTPS.
+        applicability: ["production"]

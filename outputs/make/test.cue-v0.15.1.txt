@@ -1,0 +1,8 @@
+cue2openapi: 1 reference(s) to another field were projected as that field's type, because OpenAPI cannot tie one value to another; each is described under x-rules on its schema:
+  /var/folders/4p/z_r20wrd3nd9yr84hqrx3zmw0000gn/T/TestUndescribedFieldReferenceFailsGeneration818394920/001/schema.cue:13:33
+--- PASS: TestUndescribedFieldReferenceFailsGeneration (0.00s)
+=== RUN   TestPrepareRecordsOnlyFieldReferences
+--- PASS: TestPrepareRecordsOnlyFieldReferences (0.00s)
+PASS
+ok  	github.com/gemaraproj/gemara/internal/cmd/projection	1.035s
+  >  Schema validation tests complete.

@@ -1,0 +1,17 @@
+metadata.type: 3 errors in empty disjunction:
+metadata.type: conflicting values "CapabilityCatalog" and "ControlCatlog":
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/collections.cue:15:12
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:13:2
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/metadata.cue:33:8
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/metadata.cue:71:16
+    ./cases/05-F5-type-typo.yaml:4:9
+metadata.type: conflicting values "ControlCatalog" and "ControlCatlog":
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:14:18
+    ./cases/05-F5-type-typo.yaml:4:9
+metadata.type: conflicting values "GuidanceCatalog" and "ControlCatlog":
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/collections.cue:15:12
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:13:2
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/metadata.cue:33:8
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/metadata.cue:71:57
+    ./cases/05-F5-type-typo.yaml:4:9
+exit code: 1

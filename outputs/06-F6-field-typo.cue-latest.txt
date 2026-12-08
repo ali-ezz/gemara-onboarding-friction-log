@@ -1,0 +1,6 @@
+controls.0."assessment-requirements".0.text: incomplete value string:
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:74:8
+controls.0."assessment-requirements".0.txt: field not allowed:
+    <cue-cache>/github.com/gemaraproj/gemara@v1.6.0/controlcatalog.cue:19:5
+    ./cases/06-F6-field-typo.yaml:30:9
+exit code: 1
